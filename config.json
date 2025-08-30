@@ -1,0 +1,26 @@
+{
+  "assistant_name": "Nova",
+  "wake_words": ["hey nova", "ok nova"],
+  "locale": "en-US",
+  "OPENWEATHERMAP": {
+    "OWM_API_KEY": "30f29faa4c545af57f756c1cb60cf659"
+  },
+  "email": {
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "smtp_user": "you@example.com",
+    "smtp_pass": "your-app-password",
+    "from_addr": "you@example.com"
+  },
+  "home_assistant": {
+    "base_url": "http://homeassistant.local:8123",
+    "token": "YOUR_LONG_LIVED_TOKEN"
+  },
+  "nlp": {
+    "zero_shot": false,
+    "model": "facebook/bart-large-mnli"
+  },
+  "reminders": {
+    "timezone": "Asia/Kolkata"
+  }
+}
